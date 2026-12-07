@@ -51,7 +51,7 @@ fecha,zona,grupo,tasa
 2012-02-01,España,Menores de 25,50.50
 2012-03-01,España,Menores de 25,51.20
 2012-04-01,España,Menores de 25,52.00
-2012-05-01,España,Menores de 25,52.80
+2012-05-01,España,Menores de 25,52.90
 2012-06-01,España,Menores de 25,53.00
 2012-07-01,España,Menores de 25,53.30
 2012-08-01,España,Menores de 25,53.70
@@ -111,9 +111,9 @@ fecha,zona,grupo,tasa
 2017-02-01,España,Menores de 25,40.50
 2017-03-01,España,Menores de 25,40.20
 2017-04-01,España,Menores de 25,39.80
-2017-05-01,España,Menores de 25,39.40
+2017-05-01,España,Menores de 25,39.50
 2017-06-01,España,Menores de 25,38.40
-2017-07-01,España,Menores de 25,37.40
+2017-07-01,España,Menores de 25,37.30
 2017-08-01,España,Menores de 25,36.70
 2017-09-01,España,Menores de 25,37.00
 2017-10-01,España,Menores de 25,37.50
@@ -130,7 +130,7 @@ fecha,zona,grupo,tasa
 2018-09-01,España,Menores de 25,33.60
 2018-10-01,España,Menores de 25,33.80
 2018-11-01,España,Menores de 25,33.40
-2018-12-01,España,Menores de 25,33.70
+2018-12-01,España,Menores de 25,33.80
 2019-01-01,España,Menores de 25,34.30
 2019-02-01,España,Menores de 25,34.40
 2019-03-01,España,Menores de 25,34.00
@@ -158,7 +158,7 @@ fecha,zona,grupo,tasa
 2021-01-01,España,Menores de 25,39.00
 2021-02-01,España,Menores de 25,38.60
 2021-03-01,España,Menores de 25,38.10
-2021-04-01,España,Menores de 25,39.40
+2021-04-01,España,Menores de 25,39.50
 2021-05-01,España,Menores de 25,38.50
 2021-06-01,España,Menores de 25,36.90
 2021-07-01,España,Menores de 25,33.80
@@ -175,10 +175,10 @@ fecha,zona,grupo,tasa
 2022-06-01,España,Menores de 25,29.60
 2022-07-01,España,Menores de 25,29.80
 2022-08-01,España,Menores de 25,30.90
-2022-09-01,España,Menores de 25,30.60
-2022-10-01,España,Menores de 25,29.70
+2022-09-01,España,Menores de 25,30.70
+2022-10-01,España,Menores de 25,29.60
 2022-11-01,España,Menores de 25,29.40
-2022-12-01,España,Menores de 25,29.30
+2022-12-01,España,Menores de 25,29.20
 2023-01-01,España,Menores de 25,29.40
 2023-02-01,España,Menores de 25,29.60
 2023-03-01,España,Menores de 25,29.20
@@ -186,7 +186,7 @@ fecha,zona,grupo,tasa
 2023-05-01,España,Menores de 25,28.30
 2023-06-01,España,Menores de 25,28.00
 2023-07-01,España,Menores de 25,28.00
-2023-08-01,España,Menores de 25,27.90
+2023-08-01,España,Menores de 25,28.00
 2023-09-01,España,Menores de 25,28.40
 2023-10-01,España,Menores de 25,29.10
 2023-11-01,España,Menores de 25,29.10
@@ -199,8 +199,8 @@ fecha,zona,grupo,tasa
 2024-06-01,España,Menores de 25,26.70
 2024-07-01,España,Menores de 25,27.00
 2024-08-01,España,Menores de 25,26.60
-2024-09-01,España,Menores de 25,26.10
-2024-10-01,España,Menores de 25,25.60
+2024-09-01,España,Menores de 25,26.20
+2024-10-01,España,Menores de 25,25.50
 2024-11-01,España,Menores de 25,25.40
 2024-12-01,España,Menores de 25,25.70
 2025-01-01,España,Menores de 25,26.20
@@ -211,19 +211,20 @@ fecha,zona,grupo,tasa
 2025-06-01,España,Menores de 25,24.60
 2025-07-01,España,Menores de 25,25.10
 2025-08-01,España,Menores de 25,25.10
-2025-09-01,España,Menores de 25,24.70
+2025-09-01,España,Menores de 25,24.80
 2025-10-01,España,Menores de 25,24.10
-2025-11-01,España,Menores de 25,23.60
-2025-12-01,España,Menores de 25,23.70
+2025-11-01,España,Menores de 25,23.50
+2025-12-01,España,Menores de 25,23.60
 2026-01-01,España,Menores de 25,24.00
 2026-02-01,España,Menores de 25,24.30
 2026-03-01,España,Menores de 25,24.30
-2026-04-01,España,Menores de 25,24.00
-2026-05-01,España,Menores de 25,24.00
-2026-06-01,España,Menores de 25,23.40
-2026-07-01,España,Menores de 25,22.80
-2026-08-01,España,Menores de 25,22.70
-2026-09-01,España,Menores de 25,22.80
+2026-04-01,España,Menores de 25,24.10
+2026-05-01,España,Menores de 25,24.10
+2026-06-01,España,Menores de 25,23.50
+2026-07-01,España,Menores de 25,23.00
+2026-08-01,España,Menores de 25,22.80
+2026-09-01,España,Menores de 25,22.90
+2026-10-01,España,Menores de 25,23.30
 2008-01-01,UE-27,Menores de 25,15.60
 2008-02-01,UE-27,Menores de 25,15.60
 2008-03-01,UE-27,Menores de 25,15.70
@@ -264,13 +265,13 @@ fecha,zona,grupo,tasa
 2011-02-01,UE-27,Menores de 25,22.40
 2011-03-01,UE-27,Menores de 25,22.30
 2011-04-01,UE-27,Menores de 25,22.30
-2011-05-01,UE-27,Menores de 25,22.10
+2011-05-01,UE-27,Menores de 25,22.20
 2011-06-01,UE-27,Menores de 25,22.30
 2011-07-01,UE-27,Menores de 25,22.50
 2011-08-01,UE-27,Menores de 25,22.50
 2011-09-01,UE-27,Menores de 25,22.60
 2011-10-01,UE-27,Menores de 25,22.90
-2011-11-01,UE-27,Menores de 25,23.10
+2011-11-01,UE-27,Menores de 25,23.00
 2011-12-01,UE-27,Menores de 25,23.30
 2012-01-01,UE-27,Menores de 25,23.50
 2012-02-01,UE-27,Menores de 25,23.60
@@ -284,7 +285,7 @@ fecha,zona,grupo,tasa
 2012-10-01,UE-27,Menores de 25,25.10
 2012-11-01,UE-27,Menores de 25,25.30
 2012-12-01,UE-27,Menores de 25,25.20
-2013-01-01,UE-27,Menores de 25,25.60
+2013-01-01,UE-27,Menores de 25,25.50
 2013-02-01,UE-27,Menores de 25,25.50
 2013-03-01,UE-27,Menores de 25,25.20
 2013-04-01,UE-27,Menores de 25,25.30
@@ -318,7 +319,7 @@ fecha,zona,grupo,tasa
 2015-08-01,UE-27,Menores de 25,22.00
 2015-09-01,UE-27,Menores de 25,22.20
 2015-10-01,UE-27,Menores de 25,22.20
-2015-11-01,UE-27,Menores de 25,21.70
+2015-11-01,UE-27,Menores de 25,21.60
 2015-12-01,UE-27,Menores de 25,21.70
 2016-01-01,UE-27,Menores de 25,21.50
 2016-02-01,UE-27,Menores de 25,21.40
@@ -329,14 +330,14 @@ fecha,zona,grupo,tasa
 2016-07-01,UE-27,Menores de 25,20.80
 2016-08-01,UE-27,Menores de 25,20.50
 2016-09-01,UE-27,Menores de 25,20.30
-2016-10-01,UE-27,Menores de 25,20.10
+2016-10-01,UE-27,Menores de 25,20.00
 2016-11-01,UE-27,Menores de 25,20.20
 2016-12-01,UE-27,Menores de 25,19.80
 2017-01-01,UE-27,Menores de 25,19.40
 2017-02-01,UE-27,Menores de 25,19.20
 2017-03-01,UE-27,Menores de 25,19.10
 2017-04-01,UE-27,Menores de 25,19.00
-2017-05-01,UE-27,Menores de 25,19.00
+2017-05-01,UE-27,Menores de 25,19.10
 2017-06-01,UE-27,Menores de 25,18.50
 2017-07-01,UE-27,Menores de 25,18.30
 2017-08-01,UE-27,Menores de 25,18.10
@@ -346,7 +347,7 @@ fecha,zona,grupo,tasa
 2017-12-01,UE-27,Menores de 25,17.70
 2018-01-01,UE-27,Menores de 25,17.50
 2018-02-01,UE-27,Menores de 25,17.30
-2018-03-01,UE-27,Menores de 25,17.10
+2018-03-01,UE-27,Menores de 25,17.20
 2018-04-01,UE-27,Menores de 25,16.80
 2018-05-01,UE-27,Menores de 25,16.60
 2018-06-01,UE-27,Menores de 25,16.70
@@ -371,7 +372,7 @@ fecha,zona,grupo,tasa
 2020-01-01,UE-27,Menores de 25,15.70
 2020-02-01,UE-27,Menores de 25,15.80
 2020-03-01,UE-27,Menores de 25,15.70
-2020-04-01,UE-27,Menores de 25,16.90
+2020-04-01,UE-27,Menores de 25,16.80
 2020-05-01,UE-27,Menores de 25,17.80
 2020-06-01,UE-27,Menores de 25,18.60
 2020-07-01,UE-27,Menores de 25,19.20
@@ -387,28 +388,28 @@ fecha,zona,grupo,tasa
 2021-05-01,UE-27,Menores de 25,17.70
 2021-06-01,UE-27,Menores de 25,16.90
 2021-07-01,UE-27,Menores de 25,16.20
-2021-08-01,UE-27,Menores de 25,15.90
+2021-08-01,UE-27,Menores de 25,15.80
 2021-09-01,UE-27,Menores de 25,15.40
 2021-10-01,UE-27,Menores de 25,15.30
 2021-11-01,UE-27,Menores de 25,14.90
 2021-12-01,UE-27,Menores de 25,14.60
 2022-01-01,UE-27,Menores de 25,14.60
 2022-02-01,UE-27,Menores de 25,14.30
-2022-03-01,UE-27,Menores de 25,14.40
+2022-03-01,UE-27,Menores de 25,14.50
 2022-04-01,UE-27,Menores de 25,14.60
-2022-05-01,UE-27,Menores de 25,14.20
-2022-06-01,UE-27,Menores de 25,14.70
+2022-05-01,UE-27,Menores de 25,14.10
+2022-06-01,UE-27,Menores de 25,14.60
 2022-07-01,UE-27,Menores de 25,14.60
-2022-08-01,UE-27,Menores de 25,14.80
+2022-08-01,UE-27,Menores de 25,14.70
 2022-09-01,UE-27,Menores de 25,14.90
-2022-10-01,UE-27,Menores de 25,14.50
+2022-10-01,UE-27,Menores de 25,14.40
 2022-11-01,UE-27,Menores de 25,14.50
-2022-12-01,UE-27,Menores de 25,14.40
+2022-12-01,UE-27,Menores de 25,14.50
 2023-01-01,UE-27,Menores de 25,14.20
 2023-02-01,UE-27,Menores de 25,14.20
 2023-03-01,UE-27,Menores de 25,14.10
-2023-04-01,UE-27,Menores de 25,14.10
-2023-05-01,UE-27,Menores de 25,14.30
+2023-04-01,UE-27,Menores de 25,14.20
+2023-05-01,UE-27,Menores de 25,14.40
 2023-06-01,UE-27,Menores de 25,14.60
 2023-07-01,UE-27,Menores de 25,14.50
 2023-08-01,UE-27,Menores de 25,14.80
@@ -417,11 +418,11 @@ fecha,zona,grupo,tasa
 2023-11-01,UE-27,Menores de 25,14.80
 2023-12-01,UE-27,Menores de 25,15.10
 2024-01-01,UE-27,Menores de 25,14.90
-2024-02-01,UE-27,Menores de 25,14.90
+2024-02-01,UE-27,Menores de 25,15.00
 2024-03-01,UE-27,Menores de 25,14.80
 2024-04-01,UE-27,Menores de 25,14.70
 2024-05-01,UE-27,Menores de 25,14.80
-2024-06-01,UE-27,Menores de 25,14.80
+2024-06-01,UE-27,Menores de 25,14.90
 2024-07-01,UE-27,Menores de 25,15.30
 2024-08-01,UE-27,Menores de 25,15.30
 2024-09-01,UE-27,Menores de 25,15.30
@@ -434,21 +435,22 @@ fecha,zona,grupo,tasa
 2025-04-01,UE-27,Menores de 25,14.90
 2025-05-01,UE-27,Menores de 25,14.90
 2025-06-01,UE-27,Menores de 25,15.00
-2025-07-01,UE-27,Menores de 25,15.00
+2025-07-01,UE-27,Menores de 25,14.90
 2025-08-01,UE-27,Menores de 25,15.30
-2025-09-01,UE-27,Menores de 25,15.40
-2025-10-01,UE-27,Menores de 25,15.60
+2025-09-01,UE-27,Menores de 25,15.30
+2025-10-01,UE-27,Menores de 25,15.50
 2025-11-01,UE-27,Menores de 25,15.40
 2025-12-01,UE-27,Menores de 25,15.30
 2026-01-01,UE-27,Menores de 25,15.40
 2026-02-01,UE-27,Menores de 25,15.60
 2026-03-01,UE-27,Menores de 25,15.80
 2026-04-01,UE-27,Menores de 25,15.50
-2026-05-01,UE-27,Menores de 25,15.60
-2026-06-01,UE-27,Menores de 25,15.70
-2026-07-01,UE-27,Menores de 25,15.30
-2026-08-01,UE-27,Menores de 25,15.40
-2026-09-01,UE-27,Menores de 25,15.50
+2026-05-01,UE-27,Menores de 25,15.70
+2026-06-01,UE-27,Menores de 25,15.90
+2026-07-01,UE-27,Menores de 25,15.60
+2026-08-01,UE-27,Menores de 25,15.70
+2026-09-01,UE-27,Menores de 25,15.80
+2026-10-01,UE-27,Menores de 25,15.90
 2008-01-01,España,Total,9.10
 2008-02-01,España,Total,9.30
 2008-03-01,España,Total,9.50
@@ -524,7 +526,7 @@ fecha,zona,grupo,tasa
 2014-01-01,España,Total,25.50
 2014-02-01,España,Total,25.30
 2014-03-01,España,Total,25.10
-2014-04-01,España,Total,24.90
+2014-04-01,España,Total,24.80
 2014-05-01,España,Total,24.60
 2014-06-01,España,Total,24.40
 2014-07-01,España,Total,24.30
@@ -665,7 +667,7 @@ fecha,zona,grupo,tasa
 2025-10-01,España,Total,10.20
 2025-11-01,España,Total,10.10
 2025-12-01,España,Total,10.20
-2026-01-01,España,Total,10.30
+2026-01-01,España,Total,10.20
 2026-02-01,España,Total,10.30
 2026-03-01,España,Total,10.30
 2026-04-01,España,Total,10.20
@@ -674,6 +676,7 @@ fecha,zona,grupo,tasa
 2026-07-01,España,Total,10.20
 2026-08-01,España,Total,10.20
 2026-09-01,España,Total,10.30
+2026-10-01,España,Total,10.30
 2008-01-01,UE-27,Total,7.20
 2008-02-01,UE-27,Total,7.10
 2008-03-01,UE-27,Total,7.10
@@ -722,7 +725,7 @@ fecha,zona,grupo,tasa
 2011-10-01,UE-27,Total,10.30
 2011-11-01,UE-27,Total,10.40
 2011-12-01,UE-27,Total,10.50
-2012-01-01,UE-27,Total,10.60
+2012-01-01,UE-27,Total,10.50
 2012-02-01,UE-27,Total,10.70
 2012-03-01,UE-27,Total,10.80
 2012-04-01,UE-27,Total,10.90
@@ -899,3 +902,4 @@ fecha,zona,grupo,tasa
 2026-07-01,UE-27,Total,6.20
 2026-08-01,UE-27,Total,6.20
 2026-09-01,UE-27,Total,6.20
+2026-10-01,UE-27,Total,6.20
